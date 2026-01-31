@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+  <div class="logo">MarketAI Suite</div>
+  <div class="menu">
+    <a href="/">Home</a>
+    <a href="/campaign">Campaign</a>
+    <a href="/pitch">Pitch</a>
+    <a href="/lead">Lead Score</a>
+  </div>
+</div>
+
+<div class="dashboard">
+  <div class="card" onclick="location.href='/campaign-form'">
+    <h3>🚀 Campaign Generator</h3>
+    <p>Create AI-based marketing campaigns.</p>
+  </div>
+
+  <div class="card" onclick="location.href='/pitch'">
+    <h3>🎤 Sales Pitch Creator</h3>
+    <p>Generate sales pitches using AI.</p>
+  </div>
+
+  <div class="card" onclick="location.href='/lead'">
+    <h3>⭐ Lead Qualifier</h3>
+    <p>Qualify and score your leads.</p>
+  </div>
+</div>
+
+</body>
+</html>

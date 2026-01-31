@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">MarketAI Suite</div>
+  <div class="menu">
+    <a href="/">Home</a>
+    <a href="/campaign">Campaign</a>
+    <a href="/pitch">Pitch</a>
+    <a href="/lead">Lead Score</a>
+  </div>
+</div>
+
+<!-- RESULT CONTAINER -->
+<div class="result-container">
+  <h1>{{ title }}</h1>
+
+  <div class="result-content">
+    {{ result | safe }}
+  </div>
+
+  <div class="back-btn">
+    <a href="/campaign">
+      <button>⬅ Back to Dashboard</button>
+    </a>
+  </div>
+</div>
+
+</body>
+</html>

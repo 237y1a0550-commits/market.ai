@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lead Qualifier</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+  <div class="logo">MarketAI Suite</div>
+  <div class="menu">
+    <a href="/">Home</a>
+    <a href="/campaign">Campaign</a>
+    <a href="/pitch">Pitch</a>
+    <a href="/lead">Lead Score</a>
+  </div>
+</div>
+
+<div class="form-box">
+  <h2>Lead Qualifier</h2>
+  <form method="post">
+    <input name="name" placeholder="Lead Name" required><br><br>
+    <input name="budget" placeholder="Budget" required><br><br>
+    <input name="need" placeholder="Need" required><br><br>
+    <button type="submit">Score Lead</button>
+  </form>
+</div>
+
+</body>
+</html>

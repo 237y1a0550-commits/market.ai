@@ -1,0 +1,198 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #5a3fbf, #6c4fd9);
+  color: white;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+/* HERO (Home Page) */
+.hero {
+  height: 80vh;
+  background: linear-gradient(135deg, #6c4fd9, #4b2fa6);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.start-btn {
+  background: white;
+  color: #5a3fbf;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.start-btn:hover {
+  background: #eee;
+}
+
+/* DASHBOARD (3 Cards Page) */
+.dashboard {
+  height: 85vh;
+  background: linear-gradient(135deg, #6c4fd9, #4b2fa6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  width: 260px;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h3 {
+  color: #5a3fbf;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #444;
+}
+
+/* FORM PAGES */
+.form-box {
+  width: 380px;
+  margin: 80px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.form-box h2 {
+  color: #5a3fbf;
+  margin-bottom: 20px;
+}
+
+.form-box input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form-box button {
+  background: #5a3fbf;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.form-box button:hover {
+  background: #4b2fa6;
+}
+
+/* ========================= */
+/* RESULT PAGE STYLES (BOTTOM) */
+/* ========================= */
+
+.result-container {
+  width: 70%;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.result-container h1 {
+  text-align: center;
+  color: #5a3fbf;
+  margin-bottom: 25px;
+}
+
+.result-content {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Headings inside AI result */
+.result-content h2 {
+  color: #4b2fa6;
+  margin-top: 25px;
+  border-left: 5px solid #6c4fd9;
+  padding-left: 10px;
+}
+
+/* Bullet points */
+.result-content ul {
+  margin-left: 20px;
+}
+
+.result-content li {
+  margin-bottom: 6px;
+}
+
+/* Back button */
+.back-btn {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.back-btn button {
+  background: #5a3fbf;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
